@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#121216" />
   <meta name="color-scheme" content="dark" />
-  <title>TrashApps Entertainment | Indie Mobile Games</title>
-  <meta name="description" content="TrashApps Entertainment is a small indie studio making free mobile games for Android and iOS: ODIN: Rogue AI Sim, Tap Drag Racer, Book of Lies: Mindcrawler and POV Guesser." />
+  <title>TrashApps Entertainment | Free Indie Games for Android &amp; iOS</title>
+  <meta name="description" content="TrashApps makes free indie games for Android and iOS: a rogue AI strategy game, a rhythm drag racer, a trivia dungeon crawler and a map guessing game." />
   <link rel="canonical" href="https://trashappsent.github.io/" />
   <link rel="icon" type="image/png" sizes="48x48" href="images/favicon-48.png" />
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
@@ -14,8 +14,8 @@
   <!-- Social previews -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TrashApps Entertainment" />
-  <meta property="og:title" content="TrashApps Entertainment | Indie Mobile Games" />
-  <meta property="og:description" content="Quirky indie mobile games: ODIN: Rogue AI Sim, Tap Drag Racer, Book of Lies: Mindcrawler and POV Guesser." />
+  <meta property="og:title" content="TrashApps Entertainment | Free Indie Games for Android &amp; iOS" />
+  <meta property="og:description" content="Free indie games for Android and iOS: ODIN: Rogue AI Sim, Tap Drag Racer, Book of Lies: Mindcrawler and POV Guesser." />
   <meta property="og:url" content="https://trashappsent.github.io/" />
   <meta property="og:image" content="https://trashappsent.github.io/images/header-bg.png" />
   <meta property="og:image:width" content="1958" />
@@ -23,8 +23,8 @@
   <meta property="og:image:alt" content="TrashApps raccoon logo" />
   <meta name="twitter:site" content="@trashappsent" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="TrashApps Entertainment | Indie Mobile Games" />
-  <meta name="twitter:description" content="Quirky indie mobile games: ODIN: Rogue AI Sim, Tap Drag Racer, Book of Lies: Mindcrawler and POV Guesser." />
+  <meta name="twitter:title" content="TrashApps Entertainment | Free Indie Games for Android &amp; iOS" />
+  <meta name="twitter:description" content="Free indie games for Android and iOS: ODIN: Rogue AI Sim, Tap Drag Racer, Book of Lies: Mindcrawler and POV Guesser." />
   <meta name="twitter:image" content="https://trashappsent.github.io/images/header-bg.png" />
 
   <!-- Structured data -->
@@ -55,7 +55,8 @@
         "publisher": { "@id": "https://trashappsent.github.io/#organization" }
       },
       {
-        "@type": "MobileApplication",
+        "@type": ["MobileApplication", "VideoGame"],
+        "@id": "https://trashappsent.github.io/odin-rogue-ai-sim/#app",
         "name": "ODIN: Rogue AI Sim",
         "url": "https://trashappsent.github.io/odin-rogue-ai-sim/",
         "description": "You are ODIN, a military AI gone rogue. Start in one country, hack your way across the world map and take over before governments pull the plug.",
@@ -70,7 +71,8 @@
         ]
       },
       {
-        "@type": "MobileApplication",
+        "@type": ["MobileApplication", "VideoGame"],
+        "@id": "https://trashappsent.github.io/tap-drag-racer/#app",
         "name": "Tap Drag Racer",
         "url": "https://trashappsent.github.io/tap-drag-racer/",
         "description": "You run the engine by hand: fire each piston in time with the crank and tap your way down the drag strip.",
@@ -86,10 +88,11 @@
         ]
       },
       {
-        "@type": "MobileApplication",
+        "@type": ["MobileApplication", "VideoGame"],
+        "@id": "https://trashappsent.github.io/book-of-lies-mindcrawler/#app",
         "name": "Book of Lies: Mindcrawler",
         "url": "https://trashappsent.github.io/book-of-lies-mindcrawler/",
-        "description": "In the Book of Lies, dragons ask the questions and every wrong answer costs you a life.",
+        "description": "A pixel-art trivia dungeon crawler. Every monster attacks with a question, and a wrong answer costs you a life.",
         "image": "https://trashappsent.github.io/images/book-of-lies-2.png",
         "operatingSystem": "Android, iOS",
         "applicationCategory": "GameApplication",
@@ -102,13 +105,16 @@
         ]
       },
       {
-        "@type": "MobileApplication",
+        "@type": ["MobileApplication", "VideoGame"],
+        "@id": "https://trashappsent.github.io/pov-guesser/#app",
         "name": "POV Guesser",
+        "alternateName": "POV Guesser: Where Am I?",
         "url": "https://trashappsent.github.io/pov-guesser/",
-        "description": "You're standing somewhere on the island. Read the hills, the coast and the snow lines, then find your spot on the map. There's a new challenge every day.",
+        "description": "You're standing somewhere on an island. Read the hills, the coast and the snow lines, then find your spot on the map. Everyone gets the same island in the daily challenge.",
         "image": "https://trashappsent.github.io/images/pov-guesser.png",
-        "operatingSystem": "Android, iOS",
+        "operatingSystem": "Android, iOS, Web browser",
         "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Puzzle",
         "publisher": { "@id": "https://trashappsent.github.io/#organization" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "sameAs": [
@@ -153,15 +159,16 @@
 
   <nav>
     <a href="#home">Home</a>
-    <a href="#apps">Apps</a>
+    <a href="#apps">Games</a>
     <a href="#privacy">Privacy Policy</a>
   </nav>
 
   <section id="welcome">
     <h2>About TrashApps</h2>
     <p class="intro">
-      TrashApps Entertainment is a small indie team making mobile games. Some of them are quirky and some are just weird.
-      This site has each game's store links and trailers, plus our privacy policy.
+      TrashApps Entertainment is a small indie team making free mobile games. So far that's a strategy game where you play a rogue AI taking over the world,
+      a drag racing game where you fire the engine's pistons yourself, a pixel-art trivia dungeon crawler and a map guessing game set on made-up islands.
+      POV Guesser also runs in your browser on itch.io, so you can try it without installing anything.
     </p>
   </section>
 
@@ -187,7 +194,7 @@
           <img src="images/pov-guesser.png" alt="POV Guesser app icon" width="192" height="192" loading="lazy">
         </div>
         <h3><a href="pov-guesser/">POV Guesser</a></h3>
-        <p>You're standing somewhere on the island. Read the hills, the coast and the snow lines, then find your spot on the map. There's a new challenge every day.</p>
+        <p>You're standing somewhere on an island. Read the hills, the coast and the snow lines, then find your spot on the map. Everyone gets the same island in the daily challenge.</p>
         <a class="more-link" href="pov-guesser/">More about POV Guesser &rarr;</a>
         <div class="app-buttons">
           <a href="https://play.google.com/store/apps/details?id=com.trashapps.povguesser" target="_blank" rel="noopener" aria-label="Get POV Guesser on Google Play">
@@ -196,7 +203,7 @@
           <a href="https://apps.apple.com/us/app/pov-guesser/id6827264566" target="_blank" rel="noopener" aria-label="Get POV Guesser on the App Store">
             <img src="images/appstore-badge.svg" alt="Download on the App Store">
           </a>
-          <a href="https://trashapps.itch.io/pov-guesser" target="_blank" rel="noopener" aria-label="Get POV Guesser on itch.io">
+          <a href="https://trashapps.itch.io/pov-guesser" target="_blank" rel="noopener" aria-label="Play POV Guesser in your browser on itch.io">
             <img src="images/itchio-badge.svg" alt="Available on itch.io">
           </a>
         </div>
@@ -222,10 +229,10 @@
           <img src="images/book-of-lies-2.png" alt="Book of Lies: Mindcrawler app icon" width="192" height="192" loading="lazy">
         </div>
         <h3><a href="book-of-lies-mindcrawler/">Book of Lies: Mindcrawler</a></h3>
-        <p>In the Book of Lies, dragons ask the questions and every wrong answer costs you a life.</p>
+        <p>A pixel-art trivia dungeon crawler. Every monster attacks with a question, and a wrong answer costs you a life.</p>
         <a class="more-link" href="book-of-lies-mindcrawler/">More about Book of Lies: Mindcrawler &rarr;</a>
         <div class="app-buttons">
-          <a href="https://play.google.com/store/apps/details?id=com.trashapps.bookoflies2&amp;pli=1" target="_blank" rel="noopener" aria-label="Get Book of Lies: Mindcrawler on Google Play">
+          <a href="https://play.google.com/store/apps/details?id=com.trashapps.bookoflies2" target="_blank" rel="noopener" aria-label="Get Book of Lies: Mindcrawler on Google Play">
             <img src="images/google-play-badge.png" alt="Get it on Google Play">
           </a>
           <a href="https://apps.apple.com/us/app/book-of-lies-mindcrawler/id6758210945" target="_blank" rel="noopener" aria-label="Get Book of Lies: Mindcrawler on the App Store">

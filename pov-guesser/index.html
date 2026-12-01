@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#121216" />
   <meta name="color-scheme" content="dark" />
-  <title>POV Guesser: Daily Map Guessing Game for Android, iOS and Web</title>
-  <meta name="description" content="POV Guesser is a daily map guessing game from TrashApps. Read the hills, coast and snow lines to find where you're standing. Free on Android, iOS and itch.io." />
+  <title>POV Guesser | Map Guessing Game for Android, iOS &amp; Web</title>
+  <meta name="description" content="POV Guesser is a free map guessing game for Android, iOS and the web. Read the hills, coast and snow lines to work out where you're standing on the island." />
   <link rel="canonical" href="https://trashappsent.github.io/pov-guesser/" />
   <link rel="icon" type="image/png" sizes="48x48" href="../images/favicon-48.png" />
   <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
@@ -15,15 +15,17 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TrashApps Entertainment" />
   <meta property="og:title" content="POV Guesser" />
-  <meta property="og:description" content="POV Guesser is a daily map guessing game from TrashApps. Read the hills, coast and snow lines to find where you're standing. Free on Android, iOS and itch.io." />
+  <meta property="og:description" content="POV Guesser is a free map guessing game for Android, iOS and the web. Read the hills, coast and snow lines to work out where you're standing on the island." />
   <meta property="og:url" content="https://trashappsent.github.io/pov-guesser/" />
-  <meta property="og:image" content="https://trashappsent.github.io/images/pov-guesser.png" />
-  <meta property="og:image:alt" content="POV Guesser app icon" />
+  <meta property="og:image" content="https://trashappsent.github.io/images/pov-guesser-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="POV Guesser icon next to two screenshots of the island map and the ground-level view" />
   <meta name="twitter:site" content="@trashappsent" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="POV Guesser" />
-  <meta name="twitter:description" content="POV Guesser is a daily map guessing game from TrashApps. Read the hills, coast and snow lines to find where you're standing. Free on Android, iOS and itch.io." />
-  <meta name="twitter:image" content="https://trashappsent.github.io/images/pov-guesser.png" />
+  <meta name="twitter:description" content="POV Guesser is a free map guessing game for Android, iOS and the web. Read the hills, coast and snow lines to work out where you're standing on the island." />
+  <meta name="twitter:image" content="https://trashappsent.github.io/images/pov-guesser-share.jpg" />
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -31,13 +33,29 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "MobileApplication",
+        "@type": ["MobileApplication", "VideoGame"],
+        "@id": "https://trashappsent.github.io/pov-guesser/#app",
         "name": "POV Guesser",
+        "alternateName": "POV Guesser: Where Am I?",
         "url": "https://trashappsent.github.io/pov-guesser/",
-        "description": "POV Guesser is a daily map guessing game from TrashApps. Read the hills, coast and snow lines to find where you're standing. Free on Android, iOS and itch.io.",
+        "description": "POV Guesser is a free map guessing game for Android, iOS and the web. Read the hills, coast and snow lines to work out where you're standing on the island.",
         "image": "https://trashappsent.github.io/images/pov-guesser.png",
-        "operatingSystem": "Android, iOS, Web",
+        "screenshot": [
+          "https://trashappsent.github.io/images/pov-guesser-1.webp",
+          "https://trashappsent.github.io/images/pov-guesser-2.webp",
+          "https://trashappsent.github.io/images/pov-guesser-3.webp",
+          "https://trashappsent.github.io/images/pov-guesser-4.webp",
+          "https://trashappsent.github.io/images/pov-guesser-5.webp",
+          "https://trashappsent.github.io/images/pov-guesser-6.webp"
+        ],
+        "operatingSystem": "Android, iOS, Web browser",
+        "gamePlatform": ["Android", "iOS", "Web browser"],
         "applicationCategory": "GameApplication",
+        "applicationSubCategory": "Puzzle",
+        "genre": "Puzzle",
+        "playMode": "https://schema.org/SinglePlayer",
+        "inLanguage": ["en", "fr", "es"],
+        "isAccessibleForFree": true,
         "publisher": {
           "@type": "Organization",
           "@id": "https://trashappsent.github.io/#organization",
@@ -94,7 +112,7 @@
       <img src="../images/pov-guesser.png" alt="POV Guesser app icon" width="192" height="192" fetchpriority="high">
     </div>
     <h1>POV Guesser</h1>
-    <p class="tagline">You're standing somewhere on the island. Read the hills, the coast and the snow lines, then find your spot on the map.</p>
+    <p class="tagline">You're standing somewhere on an island. Read the hills, the coast and the snow lines, then find your spot on the map. Everyone gets the same island in the daily challenge.</p>
     <div class="app-buttons">
       <a href="https://play.google.com/store/apps/details?id=com.trashapps.povguesser" target="_blank" rel="noopener" aria-label="Get POV Guesser on Google Play">
         <img src="../images/google-play-badge.png" alt="Get it on Google Play">
@@ -102,35 +120,73 @@
       <a href="https://apps.apple.com/us/app/pov-guesser/id6827264566" target="_blank" rel="noopener" aria-label="Get POV Guesser on the App Store">
         <img src="../images/appstore-badge.svg" alt="Download on the App Store">
       </a>
-      <a href="https://trashapps.itch.io/pov-guesser" target="_blank" rel="noopener" aria-label="Get POV Guesser on itch.io">
+      <a href="https://trashapps.itch.io/pov-guesser" target="_blank" rel="noopener" aria-label="Play POV Guesser in your browser on itch.io">
         <img src="../images/itchio-badge.svg" alt="Available on itch.io">
       </a>
     </div>
+    <a class="more-link" href="https://trashapps.itch.io/pov-guesser" target="_blank" rel="noopener">Or play it free in your browser on itch.io &rarr;</a>
   </header>
 
   <section class="game-body">
     <h2>About POV Guesser</h2>
-    <p>POV Guesser drops you somewhere on an island and shows you the view. Work out where you are from what you can see (the shape of the hills, the line of the coast, where the snow starts), then mark your spot on the map.</p>
-    <p>A new challenge comes out every day, so there's always a fresh view to read.</p>
+    <p>POV Guesser is a map guessing game. You get an eye-level view of a low-poly 3D island with the top-down map above it, and you work out where you're standing from the peaks, the coastline, the forests and the snow. Some modes also ask which way you're facing.</p>
+    <p>Every island is procedurally generated from a short code, and there are over a trillion of them. Send a code to a friend and you'll both get the exact same island. The daily challenge gives everyone the same island each day, so you can come back and keep a streak going.</p>
+    <p>It's free on Android and iOS (with ads), and the web version on itch.io runs in your browser with nothing to install.</p>
+
+    <h2>Game modes</h2>
+    <ul class="features">
+      <li><strong>Which Way:</strong> four lettered markers on the map, each with a view cone. Pick the one whose spot and direction match the view.</li>
+      <li><strong>Which Spot:</strong> the same four markers with no cones. Swipe to look around and pick the one you're standing on.</li>
+      <li><strong>Free Look:</strong> swipe to look around, then drop a pin anywhere on the map. The closer you get, the more you score.</li>
+      <li><strong>Snapshot:</strong> one frozen view with no turning, then drop your pin.</li>
+      <li><strong>Compass:</strong> your position is marked, and you pick which of eight directions the camera is facing.</li>
+    </ul>
+    <p>Each mode plays as Best of 5 (five rounds worth up to 5,000 points each, 25,000 in total) or Survival, where you get 30 seconds a round and the run ends at your first wrong answer or timeout.</p>
 
     <h2>Game features</h2>
     <ul class="features">
-      <li><strong>Read the landscape:</strong> hills, coastline and snow lines are your clues</li>
-      <li>Find your spot on the island map</li>
-      <li>A new challenge every day</li>
+      <li>Over a trillion procedurally generated islands, each made from a short code</li>
+      <li>Share a map code and a friend plays the same islands</li>
+      <li>A daily challenge with the same island for everyone and a streak to keep</li>
+      <li>Split-screen play with the map above and the first-person view below</li>
+      <li>Low-poly terrain with hills, coastlines, forests and snowcaps to read</li>
+      <li>Playable in the browser on itch.io as well as on phones and tablets</li>
     </ul>
+
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <img src="../images/pov-guesser-1.webp" alt="A new POV Guesser island being generated from a shareable map code" width="540" height="960" loading="lazy">
+      <img src="../images/pov-guesser-2.webp" alt="Which Way mode: four lettered markers on the island map above the ground-level view" width="540" height="960" loading="lazy">
+      <img src="../images/pov-guesser-3.webp" alt="Survival mode on a two-part island, on a streak of 12" width="540" height="960" loading="lazy">
+      <img src="../images/pov-guesser-4.webp" alt="Free Look: a pin dropped 29 m from the real spot for 4,094 points" width="540" height="960" loading="lazy">
+      <img src="../images/pov-guesser-5.webp" alt="Compass mode: picking which of eight directions the camera faces" width="540" height="960" loading="lazy">
+      <img src="../images/pov-guesser-6.webp" alt="The daily challenge island, the same one for every player" width="540" height="960" loading="lazy">
+    </div>
 
     <h2>Details</h2>
     <dl class="facts">
-      <dt>Price</dt><dd>Free</dd>
-      <dt>Platforms</dt><dd>Android, iOS, Web</dd>
+      <dt>Price</dt><dd>Free (the mobile versions have ads)</dd>
+      <dt>Platforms</dt><dd>Android, iPhone and iPad (iOS 15 or later), web browser (itch.io)</dd>
+      <dt>Genre</dt><dd>Puzzle, map guessing</dd>
+      <dt>Languages</dt><dd>English, French, Spanish</dd>
+      <dt>Age rating</dt><dd>4+</dd>
     </dl>
+
+    <h2>Questions about POV Guesser</h2>
+    <div class="faq">
+      <h3>Can I play POV Guesser in a browser?</h3>
+      <p>Yes. The web version is on itch.io and runs right on the page, so you can play it free without installing anything. It has the same five modes and the daily challenge.</p>
+      <h3>Is POV Guesser like GeoGuessr?</h3>
+      <p>Both games ask you to work out where you are from what you can see. GeoGuessr uses real-world Street View imagery. POV Guesser uses generated low-poly islands, so your clues are the terrain (hills, coast, forests and snow), and in some modes you also have to name the direction you're facing.</p>
+      <h3>Is POV Guesser free?</h3>
+      <p>Yes, on Android, iOS and itch.io. The Android and iOS versions show ads.</p>
+    </div>
 
     <h2>More from TrashApps</h2>
     <ul class="features">
-      <li><a href="../odin-rogue-ai-sim/">ODIN: Rogue AI Sim</a></li>
-      <li><a href="../tap-drag-racer/">Tap Drag Racer</a></li>
-      <li><a href="../book-of-lies-mindcrawler/">Book of Lies: Mindcrawler</a></li>
+      <li><a href="../odin-rogue-ai-sim/">ODIN: Rogue AI Sim</a>, a strategy game where you play a rogue AI taking over the world</li>
+      <li><a href="../tap-drag-racer/">Tap Drag Racer</a>, a rhythm drag racing game where you fire the pistons yourself</li>
+      <li><a href="../book-of-lies-mindcrawler/">Book of Lies: Mindcrawler</a>, a pixel-art trivia dungeon crawler</li>
     </ul>
   </section>
 

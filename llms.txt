@@ -1,0 +1,27 @@
+# TrashApps Entertainment
+
+> TrashApps Entertainment is a small indie studio making free mobile games for Android and iOS. One of the games, POV Guesser, also runs in a web browser on itch.io.
+
+## Games
+
+- [ODIN: Rogue AI Sim](https://trashappsent.github.io/odin-rogue-ai-sim/): AI takeover strategy game for Android (iOS coming soon). You play ODIN, a rogue military AI, and spread across a world map of 173 countries through borders, trade routes and network links while a coalition builds disarmament labs to shut you down. Similar in idea to Plague Inc., with a rogue AI in place of a disease. 27 upgrades in four trees. Free with ads. Rated Everyone 10+ on Google Play.
+- [Tap Drag Racer](https://trashappsent.github.io/tap-drag-racer/): rhythm drag racing game for Android and iOS. You tap each cylinder as its crank needle passes the target window to fire the engine. 2 to 6 cylinders, time trials, the Keep It Alive combo run, solo practice and local Wi-Fi multiplayer. Free with ads. English, French and Spanish.
+- [Book of Lies: Mindcrawler](https://trashappsent.github.io/book-of-lies-mindcrawler/): pixel-art trivia dungeon crawler for Android and iOS. Monsters attack with questions, wrong answers cost a life, and a dragon boss waits at the end of each level. Over 4,000 questions in 24 categories. Free with ads.
+- [POV Guesser](https://trashappsent.github.io/pov-guesser/): map guessing game for Android, iOS and the web. You work out where you're standing on a procedurally generated low-poly island from its terrain, a GeoGuessr-style game set on made-up islands. Five modes (Which Way, Which Spot, Free Look, Snapshot, Compass), Best of 5 and Survival rules, shareable map codes and a daily challenge. Free; English, French and Spanish.
+
+## Where to get them
+
+- ODIN: Rogue AI Sim on Google Play: https://play.google.com/store/apps/details?id=com.trashapps.projectodin
+- Tap Drag Racer on Google Play: https://play.google.com/store/apps/details?id=com.trashapps.tapdragracing
+- Tap Drag Racer on the App Store: https://apps.apple.com/us/app/tap-drag-racer/id6820187710
+- Book of Lies: Mindcrawler on Google Play: https://play.google.com/store/apps/details?id=com.trashapps.bookoflies2
+- Book of Lies: Mindcrawler on the App Store: https://apps.apple.com/us/app/book-of-lies-mindcrawler/id6758210945
+- POV Guesser on Google Play: https://play.google.com/store/apps/details?id=com.trashapps.povguesser
+- POV Guesser on the App Store: https://apps.apple.com/us/app/pov-guesser/id6827264566
+- POV Guesser in the browser (itch.io): https://trashapps.itch.io/pov-guesser
+
+## Contact
+
+- Email: trashappsentertainment@gmail.com
+- YouTube: https://www.youtube.com/@trashappsent
+- X: https://x.com/trashappsent

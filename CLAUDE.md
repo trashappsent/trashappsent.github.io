@@ -17,6 +17,7 @@ Run new or edited copy through the `/humanizer:humanizer` skill before committin
 - Headings in sentence case ("Our games", not "Our Games").
 - Keep the voice casual and a bit playful, but every sentence should tell the reader a fact about the game.
 - Don't invent features, platforms, languages, ratings or dates. Use only what the store listings or the owner confirm.
+- The owner has confirmed two comparisons that are fine to name: ODIN: Rogue AI Sim is like Plague Inc., and POV Guesser is like GeoGuessr. Use them in the Q&A sections and `llms.txt`, not in titles or meta descriptions.
 - Legal text (privacy policy) stays plain and neutral; don't change its meaning.
 
 ## SEO rules
@@ -29,3 +30,9 @@ Run new or edited copy through the `/humanizer:humanizer` skill before committin
 - When adding a page: add a canonical link, OG/Twitter tags, `MobileApplication` + `BreadcrumbList` JSON-LD, an entry in `sitemap.xml`, and cross-links in the "More from TrashApps" lists.
 - When a page's content changes, update its `<lastmod>` in `sitemap.xml`.
 - After editing JSON-LD, check it still parses as valid JSON.
+- Never rename a game folder or remove an in-page `id` (`/#apps`, `/#privacy`, the game paths). Store listings and other sites link to them, and GitHub Pages can't redirect. Change titles and copy freely; keep the URLs.
+- Each game's JSON-LD entity is `["MobileApplication", "VideoGame"]` with `"@id": "<page URL>#app"`; the home page uses the same `@id`s.
+- Each game page has a "Questions about Game Name" section (`<div class="faq">`, `<h3>` question, `<p>` answer). Keep answers short and factual, and only answer from the store listings.
+- Screenshots are 540&times;960 WebP named `images/<slug>-N.webp`, listed in the JSON-LD `screenshot` array. Share images are 1200&times;630 JPG at `images/<slug>-share.jpg` with `twitter:card` set to `summary_large_image`.
+- When a game's facts change (platforms, modes, price, languages), update `llms.txt` too.
+- Check facts against the live store listings before writing: they change (POV Guesser gained five modes after its page was first written).
