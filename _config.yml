@@ -1,0 +1,5 @@
+# GitHub Pages builds this site with Jekyll. Files listed under "exclude" stay in
+# the repo but are not published on the website.
+exclude:
+  - CLAUDE.md
+  - README.md

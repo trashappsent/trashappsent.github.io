@@ -2,6 +2,8 @@
 
 Static GitHub Pages site (plain HTML/CSS, no build step). Home page is `index.html`; each game has its own folder with an `index.html`.
 
+GitHub Pages publishes every file in the repo unless `_config.yml` excludes it. Repo-only files (`CLAUDE.md`, `README.md`) are listed there; add any new non-site file to that list. Keep `app-ads.txt`, `BingSiteAuth.xml`, the `google*.html` verification file and `topography-guesser/daily.json` published, since other services fetch them.
+
 ## Writing rules for reader-facing text
 
 Apply these to every visible string: headings, paragraphs, taglines, list items, button labels, `alt`/`aria-label` text, and the `<title>`, meta, Open Graph, Twitter and JSON-LD descriptions.
